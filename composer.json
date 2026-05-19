@@ -1,0 +1,20 @@
+{
+    "name": "acme/custom-blocks",
+    "type": "bagisto-library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Acme\\CustomBlocks\\": "src/"
+        }
+    },
+    "require": {
+        "bagistoplus/visual": "^2.0@dev"
+    },
+    "extra": {
+    "laravel": {
+      "providers": [
+        "Acme\\CustomBlocks\\ServiceProvider"
+      ]
+    }
+  }
+}
